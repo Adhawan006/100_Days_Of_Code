@@ -20,5 +20,5 @@ public class sum2 {
             map.put(arr[x], x);
         }
         return new int[] {-1, -1};
-    }
+    }   
 }
